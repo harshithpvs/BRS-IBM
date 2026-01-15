@@ -22,3 +22,21 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+
+# venv
+brs_backend/venv
+brs_backend/fast_apis/__pycache__
+
+
+# files
+brs_backend1/.env
+brs_frontend1/.env
+brs_frontend1
+
+brs_frontend/node_modules
+brs_frontend/package-lock.json
+
+
+
+.vscode
